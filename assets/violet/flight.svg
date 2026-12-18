@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="232" viewBox="0 0 1040 232" role="img"><title>φ-DRO concept diagram. Onboard sensors connect wirelessly to browser controls.</title>
+<defs>
+ <radialGradient id="light"><stop stop-color="#5a3893" stop-opacity=".6"/><stop offset="1" stop-color="#100c1b" stop-opacity="0"/></radialGradient>
+ <linearGradient id="steel" x2=".12" y2="1"><stop stop-color="#f2eaff"/><stop offset=".65" stop-color="#b792fe"/><stop offset="1" stop-color="#6849a1"/></linearGradient>
+ <linearGradient id="line"><stop stop-color="#5f3e97"/><stop offset=".45" stop-color="#ecd6ff"/><stop offset="1" stop-color="#5f3e97"/></linearGradient>
+ <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M0 24V0H24" fill="none" stroke="#ae82fd" stroke-opacity=".13"/></pattern>
+ <g id="rotor"><path d="m-10 0 1 20 9 5 9-5 1-20Z" fill="#291a40" stroke="#c59bfd" stroke-width="2"/><path d="M-10 6H10" stroke="#c59bfd" stroke-width="3"/><ellipse rx="60" ry="10" fill="#c59aff" fill-opacity=".09" stroke="#9470cd" stroke-width="1.5"/><path d="M-54-3Q-26-8 0 0Q33-2 54 3Q31 8 0 0Q-37 3-54-3" fill="url(#steel)"/><ellipse rx="6" ry="4" fill="#f2deff"/></g>
+</defs>
+<rect width="1038" height="230" x="1" y="1" rx="18" fill="#0f0a1a" stroke="#3b2858" stroke-width="2"/>
+<rect width="1038" height="230" x="1" y="1" rx="18" fill="url(#grid)"/>
+<ellipse cx="207" cy="121" rx="275" ry="168" fill="url(#light)"/>
+<ellipse cx="822" cy="110" rx="258" ry="155" fill="url(#light)"/>
+<g transform="translate(207 93)" stroke-linejoin="round">
+ <path d="M-23 11l-16 40h-9m71-40 16 40h9" stroke="#ae8cdb" fill="none" stroke-width="6"/>
+ <path d="M-82-29 0 2 82-29" stroke="#9270bf" fill="none" stroke-width="8"/>
+ <use href="#rotor" x="-82" y="-44"/><use href="#rotor" x="82" y="-44"/>
+ <path d="m-43 1 10-18 16-5h34l16 5L43 1l-12 18h-62Z" fill="url(#steel)" stroke="#d8beff" stroke-width="2"/>
+ <path d="M-43 1-21 7H21L43 1 31 19H-31Z" fill="#1a122a"/>
+ <rect x="-15" y="13" width="30" height="26" rx="7" fill="#231833" stroke="#d6b7ff" stroke-width="2"/>
+ <circle cy="26" r="9" fill="#0c0714" stroke="#9568e9" stroke-width="2"/><circle cx="-2" cy="24" r="3" fill="#e6ceff"/>
+ <path d="M-110 8-34 1m144 7L34 1" stroke="#7957b0" stroke-width="10"/>
+ <path d="M-110 6-34-1m144 7L34-1" stroke="#ddbdff" stroke-width="2"/>
+ <use href="#rotor" x="-111" y="-6"/><use href="#rotor" x="111" y="-6"/>
+</g>
+<path d="M393 100H482M558 100H650" fill="none" stroke="url(#line)" stroke-width="2" stroke-dasharray="6 6"/>
+<g fill="#ddc2ff"><circle cx="393" cy="100" r="4"/><circle cx="650" cy="100" r="4"/><circle cx="520" cy="108" r="4"/></g>
+<g stroke="#d1acff" stroke-width="4" stroke-linecap="round" fill="none"><path d="M500 90Q520 72 540 90M508 98Q520 87 532 98"/></g>
+<g transform="translate(704 33)">
+<rect width="246" height="122" fill="#161023" stroke="#c9aafb" rx="9" stroke-width="2.5"/>
+<path d="M0 24H246" stroke="#9775cb" stroke-width="2"/>
+<g fill="#b589fc"><circle cx="14" cy="12" r="3"/><circle cx="24" cy="12" r="3"/><circle cx="34" cy="12" r="3"/></g>
+<rect x="13" y="37" width="148" height="71" rx="4" fill="#221838"/>
+<path d="M13 72h148M87 37v71" stroke="#534076"/>
+<path d="M17 85l18-6 12 5 19-22 21 12 15-27 16 35 15-11 19 6" stroke="#cba1ff" stroke-width="3" stroke-linejoin="round" fill="none"/>
+<path d="M178 49H231M178 72H231M178 95H231" stroke="#8160ad" stroke-width="3"/>
+<g fill="#e8cdff"><circle cx="190" cy="49" r="5"/><circle cx="214" cy="72" r="5"/><circle cx="203" cy="95" r="5"/></g>
+</g>
+<g text-anchor="middle" font-family="Arial,sans-serif" font-size="23" font-weight="bold" fill="#f5eeff"><text x="207" y="199">Onboard sensors</text><text x="520" y="199">Wireless link</text><text x="827" y="199">Browser controls</text></g></svg>
