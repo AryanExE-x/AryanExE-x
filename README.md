@@ -29,6 +29,6 @@ I practice data structures and algorithms in Java. My [Java practice repository]
 **Hardware** &nbsp; `Arduino` &nbsp; `Raspberry Pi`  
 **Tools** &nbsp; `Git` &nbsp; `Linux` &nbsp; `VS Code`
 
-<a href="https://github.com/AryanExE-x"><img src="./assets/violet/activity.svg?v=2" width="100%" alt="GitHub activity over the last 26 weeks shown in the chart. Open the profile for current contributions."></a>
+<a href="https://github.com/AryanExE-x"><img src="./assets/violet/activity.svg" width="100%" alt="GitHub activity over the last 26 weeks shown in the chart. Open the profile for current contributions."></a>
 
 Working on a drone, a developer tool, or a hackathon project? [Tell me what you're building.](https://www.linkedin.com/in/aryanprasad8888/)
