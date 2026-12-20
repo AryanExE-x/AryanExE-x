@@ -4,7 +4,7 @@
 </picture>
 
 <p>
-  <a href="https://www.linkedin.com/in/aryanprasad8888/"><img src="./assets/violet/linkedin.svg" height="35" alt="LinkedIn"></a>&nbsp;
+  <a href="https://www.linkedin.com/in/iamaryanp/"><img src="./assets/violet/linkedin.svg" height="35" alt="LinkedIn"></a>&nbsp;
   <a href="mailto:contact.aryan.p@gmail.com"><img src="./assets/violet/email.svg" height="35" alt="Email Aryan"></a>&nbsp;
   <a href="https://github.com/AryanExE-x?tab=repositories"><img src="./assets/violet/repositories.svg" height="35" alt="Repositories"></a>
 </p>
