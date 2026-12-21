@@ -6,7 +6,8 @@
 <p>
   <a href="https://www.linkedin.com/in/iamaryanp/"><img src="./assets/violet/linkedin.svg" height="35" alt="LinkedIn"></a>&nbsp;
   <a href="mailto:contact.aryan.p@gmail.com"><img src="./assets/violet/email.svg" height="35" alt="Email Aryan"></a>&nbsp;
-  <a href="https://github.com/AryanExE-x?tab=repositories"><img src="./assets/violet/repositories.svg" height="35" alt="Repositories"></a>
+  <a href="https://github.com/AryanExE-x?tab=repositories"><img src="./assets/violet/repositories.svg" height="35" alt="Repositories"></a>&nbsp;
+  <a href="https://aryannn.vercel.app/"><img src="./assets/violet/portfolio.svg" height="35" alt="Portfolio"></a>
 </p>
 
 I'm **Aryan**, a computer science student at **Shiv Nadar University**. I write Java and Python, and I like projects that get me away from the keyboard and into a hardware lab.
@@ -31,4 +32,4 @@ I practice data structures and algorithms in Java. My [Java practice repository]
 
 <a href="https://github.com/AryanExE-x"><img src="./assets/violet/activity.svg" width="100%" alt="GitHub activity over the last 26 weeks shown in the chart. Open the profile for current contributions."></a>
 
-Working on a drone, a developer tool, or a hackathon project? [Tell me what you're building.](https://www.linkedin.com/in/aryanprasad8888/)
+Working on a drone, a developer tool, or a hackathon project? [Tell me what you're building.](https://www.linkedin.com/in/iamaryanp/)
